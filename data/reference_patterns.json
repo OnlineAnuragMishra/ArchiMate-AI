@@ -1,0 +1,26 @@
+[
+  {
+    "id": "PAT-001",
+    "name": "Virtualization cluster",
+    "type": "compute",
+    "source": "Synthetic portfolio example"
+  },
+  {
+    "id": "PAT-002",
+    "name": "GPU and AI compute platform",
+    "type": "accelerated-compute",
+    "source": "Synthetic portfolio example"
+  },
+  {
+    "id": "PAT-003",
+    "name": "Hybrid edge platform",
+    "type": "edge",
+    "source": "Synthetic portfolio example"
+  },
+  {
+    "id": "PAT-004",
+    "name": "Data protection and recovery",
+    "type": "data-protection",
+    "source": "Synthetic portfolio example"
+  }
+]
